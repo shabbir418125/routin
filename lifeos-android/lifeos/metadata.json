@@ -1,0 +1,6 @@
+{
+  "name": "LifeOS",
+  "description": "Personal digital life operating system with offline-first planning, tasks, routines, habits, goals, learning, personal finance (BDT/USD), analytics, and a bilingual English/Bengali AI assistant.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
