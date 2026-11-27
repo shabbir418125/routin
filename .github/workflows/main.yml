@@ -14,10 +14,6 @@ jobs:
   apk:
     runs-on: ubuntu-latest
 
-    defaults:
-      run:
-        working-directory: ./lifeos
-
     steps:
       - name: Checkout repository
         uses: actions/checkout@v5
@@ -60,12 +56,12 @@ jobs:
         run: npx cap sync android
 
       - name: Build debug APK
-        working-directory: ./lifeos/android
+        working-directory: ./android
         run: ./gradlew assembleDebug --no-daemon
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
           name: LifeOS-debug-apk
-          path: lifeos/android/app/build/outputs/apk/debug/*.apk
+          path: android/app/build/outputs/apk/debug/*.apk
           retention-days: 14
